@@ -1,0 +1,44 @@
+JSON is a object in string format
+
+-- Basic structure
+      Data is in key - Value pair
+
+      keys are always in strings
+         "name": Value
+
+         value can be: 
+            1. string 
+            2. number
+            3. boolean 
+            4. array
+            5. object
+            6. null
+
+
+        {
+            "name": "Jogesh",
+            "age" : 24,
+            "isStudent": false,
+            "skills": [
+                "java",
+                "football"
+            ],
+            "address":{
+                "street": "1/23",
+                "city": "Dhaka",
+                "postCode": 5305
+            }
+        }
+
+
+-- to test our created json valid or not
+     -- go to JSONLint website and check
+
+
+-- nested json object
+       {
+           "users":[
+               {"name": "aa", "age": 34},
+               {"name": "ta", "age": 24}
+           ]
+       }
